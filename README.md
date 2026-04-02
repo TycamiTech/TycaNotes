@@ -1,11 +1,5 @@
 # Personal Notes Dashboard
 
-<p align="center">
-  <img src="https://via.placeholder.com/400x300.png?text=Layar+Login" width="45%"/>
-  <img src="https://via.placeholder.com/400x300.png?text=Dasbor+Utama" width="45%"/>
-</p>
-> "A clean, minimalist space for organizing your thoughts... Updated at the source."
-
 Website **Personal Notes** ini adalah dasbor catatan statis yang aman, dirancang dengan antarmuka gelap yang elegan untuk menampung pengetahuan teknis tentang Server, Jaringan, dan Panduan Umum.
 
 Fitur utama dari proyek ini adalah kesederhanaan dan keamanan statisnya. Situs ini **wajib login** sebelum dapat diakses. Tidak ada backend atau database dinamis di sini. Semua data catatan dikelola secara manual langsung di dalam file kode JavaScript (`notes.js`). Untuk memperbarui catatan, saya perlu mengubah kode tersebut dan melakukan deployment ulang.
